@@ -5,25 +5,80 @@ RP2040 Pico carrier with breakouts and onboard power (Capistor QX line)
 ## At a Glance
 
 - **Status**: Routed
-- **Board size**: (unknown)
+- **Board size**: 66.38 x 64.43 mm
 - **Layers**: 2
-- **Components**: ?
+- **Components**: 46
 - **Key ICs**:
   - U1: TXB0104PW
 
-## Renders
+## Schematic
+
+![Schematic](reports/schematic.png)
+
+Full PDF: [reports/schematic.pdf](reports/schematic.pdf)
+
+## Component Roles
+
+- **RP2040** (via Raspberry Pi Pico module) - main MCU; carrier exposes GPIOs for application logic
+- **MP1584EN-LF-Z** - 3A step-down DC-DC buck converter; drops the 12 V input down to a clean rail for the Pico
+- **L7805** - linear 5 V regulator for low-noise rails feeding the LCD/sensor I/O
+- **SMBJ18A** - 18 V TVS diode on the 12 V_IN; clamps input transients to protect downstream regulators
+- **SK34** - Schottky diode for reverse-polarity protection on the input
+- **J1 (12V_IN), J3 (LCD), J4 (rotary switch), J5 (button), J6 (DS18B20), J7/J8 (dual solenoid drivers)** - application I/O for a small heater/process controller built around the Pico
+
+## PCB
 
 ![3D top](reports/board-3d.png)
 
 ![3D bottom](reports/board-3d-back.png)
 
-**PCB top**
+**Top copper**
 
 ![PCB top](reports/pcb-top.svg)
 
-**PCB bottom**
+**Bottom copper**
 
 ![PCB bottom](reports/pcb-bottom.svg)
+
+## Bill of Materials
+
+| Refs | Value | Footprint | Qty | MPN | LCSC |
+|------|-------|-----------|----:|-----|------|
+| A1 | RaspberryPi_Pico | Module:RaspberryPi_Pico_Common_Unspecified | 1 |  |  |
+| C1,C10 | 100n | Capacitor_SMD:C_0402_1005Metric | 2 |  |  |
+| C4,C5 | 22uF | Capacitor_SMD:C_0402_1005Metric | 2 |  |  |
+| C6,C7,C11 | 22uF | Capacitor_SMD:C_0805_2012Metric | 3 |  |  |
+| C8 | 10uF | Capacitor_SMD:C_0805_2012Metric | 1 |  |  |
+| C9 | 150pF | Capacitor_SMD:C_0402_1005Metric | 1 |  |  |
+| D1,D2 | 1N4148 | Diode_SMD:D_SMA | 2 |  |  |
+| D3 | SMBJ18A | Diode_SMD:D_SMB | 1 |  |  |
+| D4 | SK34 | Diode_SMD:D_SMA | 1 |  |  |
+| D6 | D_Schottky | Diode_SMD:D_0201_0603Metric | 1 |  |  |
+| IC2 | MP1584EN-LF-Z | SOIC127P600X170-9N | 1 |  |  |
+| J1 | 12V_IN | Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical | 1 |  |  |
+| J2 | Flow_sensor_con | Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical | 1 |  |  |
+| J3 | LCD_CON | Connector_JST:JST_XH_B4B-XH-AM_1x04_P2.50mm_Vertical | 1 |  |  |
+| J4 | ROTARY_SW_CON | Connector_JST:JST_XH_B5B-XH-AM_1x05_P2.50mm_Vertical | 1 |  |  |
+| J5 | BUTTON | Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical | 1 |  |  |
+| J6 | DS18B20_CONN | Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical | 1 |  |  |
+| J7 | SOLENOID_A_CON | Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical | 1 |  |  |
+| J8 | SOLENOID_B_CON | Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical | 1 |  |  |
+| L1 | 15uH | Inductor_SMD:L_6.3x6.3_H3 | 1 |  |  |
+| Q1,Q2 | A03406 | Package_TO_SOT_SMD:SOT-23-3 | 2 |  |  |
+| R1-R5,R10 | 10k | Resistor_SMD:R_0402_1005Metric | 6 |  |  |
+| R9 | 4.7k | Resistor_SMD:R_0402_1005Metric | 1 |  |  |
+| R11,R13,R14 | 100k | Resistor_SMD:R_0402_1005Metric | 3 |  |  |
+| R12 | 24.9k | Resistor_SMD:R_0402_1005Metric | 1 |  |  |
+| R15 | 40.2k | Resistor_SMD:R_0402_1005Metric | 1 |  |  |
+| R16 | 210k | Resistor_SMD:R_0402_1005Metric | 1 |  |  |
+| TH1 | PTC | Fuse:Fuse_2920_7451Metric | 1 |  |  |
+| TP1 | 12V | TestPoint:TestPoint_Pad_1.0x1.0mm | 1 |  |  |
+| TP2 | 5V | TestPoint:TestPoint_Pad_1.0x1.0mm | 1 |  |  |
+| TP3 | 3V3 | TestPoint:TestPoint_Pad_1.0x1.0mm | 1 |  |  |
+| TP4 | GND | TestPoint:TestPoint_Pad_1.0x1.0mm | 1 |  |  |
+| U1 | TXB0104PW | Package_SO:TSSOP-14_4.4x5mm_P0.65mm | 1 |  |  |
+
+_33 of 33 line items don't have an LCSC code in the schematic - search [LCSC](https://www.lcsc.com/) or [JLC parts search](https://jlcsearch.tscircuit.com/) by MPN or footprint when sourcing._
 
 ## Files
 
@@ -34,10 +89,6 @@ RP2040 Pico carrier with breakouts and onboard power (Capistor QX line)
 - `reports/bom.csv` - bill of materials
 - `reports/pcb-top.svg`, `reports/pcb-bottom.svg` - copper artwork
 - `reports/board-stats.json` - KiCad-generated board statistics
-
-## Notes
-
-Title block: 'QX Powered'
 
 ---
 
