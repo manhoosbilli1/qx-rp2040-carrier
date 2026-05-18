@@ -1,0 +1,18 @@
+.MP1584EN-LF-Z :1 ;Switching Voltage Regulators 3A 1.5MHz 28V Nonsync Buck
+SOIC127P600X170-9N
+*STM IC
+*NGS
+*PLB 1="SW" 2="EN" 3="COMP" 4="FB" 5="GND" 6="FREQ" 7="VIN" 8="BST" 9="EP"
+*MXP 9
+*DFN MP1584EN-LF-Z
+~!Manufacturer_Name (Monolithic Power Systems (MPS))
+~!Manufacturer_Part_Number (MP1584EN-LF-Z)
+~!Mouser Part Number (946-MP1584ENLFZ)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Monolithic-Power-Systems-MPS/MP1584EN-LF-Z?qs=rC7bBWoQAAktQUA%2FYI26vA%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://componentsearchengine.com/Datasheets/1/MP1584EN-LF-Z.pdf)
+~!Height (1.7mm)
+~!3D_Model (MP1584EN-LF-Z)
+MP1584EN-LF-Z
+1.1!Y 2.1!I 3.1!U 4.1!I 5.1!G 6.1!I 7.1!P 8.1!I 9.1!U 

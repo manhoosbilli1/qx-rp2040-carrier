@@ -1,0 +1,9 @@
+Manufacturer=Monolithic Power Systems (MPS)
+PartNumber=MPM3610GQV-P
+PartCategory=Integrated Circuit
+PackageCategory=Other
+PinCount=20
+Version=1.2
+Released=2020-04-22 14:05:07
+Downloaded=2025-10-28 22:33:36
+3D=Y

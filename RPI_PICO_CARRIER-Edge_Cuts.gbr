@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.5*%
+%TF.CreationDate,2025-10-31T06:17:02+04:00*%
+%TF.ProjectId,RPI_PICO_CARRIER,5250495f-5049-4434-9f5f-434152524945,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.5) date 2025-10-31 06:17:02*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.200000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X121519674Y-63519674D02*
+X187898000Y-63519674D01*
+X187898000Y-127948000D01*
+X121519674Y-127948000D01*
+X121519674Y-63519674D01*
+M02*

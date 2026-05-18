@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "5V buck MPM")(type "KiCad")(uri "${KIPRJMOD}/lib/LIB_MPM3610GQV-P/MPM3610GQV-P/KiCad/MPM3610GQV-P.kicad_sym")(options "")(descr ""))
+  (lib (name "MP1584EN-LF-Z")(type "Legacy")(uri "${KIPRJMOD}/lib/LIB_MP1584EN-LF-Z/MP1584EN-LF-Z/KiCad/MP1584EN-LF-Z.lib")(options "")(descr ""))
+)

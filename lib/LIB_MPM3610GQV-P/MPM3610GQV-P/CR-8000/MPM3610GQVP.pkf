@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "MPM3610GQVP"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "MPM3610GQVP")
+        (spec "default")
+    )
+)

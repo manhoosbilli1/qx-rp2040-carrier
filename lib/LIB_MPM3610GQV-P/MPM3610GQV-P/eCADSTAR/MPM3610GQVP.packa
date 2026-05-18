@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "MPM3610GQV-P"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-04-22-14:05:07)
+    (mountForm default
+        (footprintRef "MPM3610GQVP")
+        (spec "System")
+    )
+)

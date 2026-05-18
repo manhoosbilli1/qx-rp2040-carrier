@@ -1,0 +1,124 @@
+{
+  "metadata": {
+    "date": "2026-05-18T04:06:59",
+    "generator": "KiCad 10.0.1",
+    "project": "RPI_PICO_CARRIER",
+    "board_name": "RPI_PICO_CARRIER"
+  },
+  "board": {
+    "has_outline": true,
+    "width": "66.3783 mm",
+    "height": "64.4283 mm",
+    "area": "4276.644 mm²",
+    "front_component_density": "50.96",
+    "back_component_density": "5.64",
+    "front_copper_area": "3217.685 mm²",
+    "back_copper_area": "3360.08 mm²",
+    "min_track_clearance": "0.2016 mm",
+    "min_track_width": "0.2000 mm",
+    "min_drill_diameter": "0.3000 mm",
+    "board_thickness": "1.6000 mm",
+    "front_footprint_area": "2179.336 mm²",
+    "back_footprint_area": "241.205 mm²",
+    "front_footprint_density": "50.96",
+    "back_footprint_density": "5.64"
+  },
+  "pads": {
+    "through_hole": 63,
+    "smd": 133,
+    "connector": 0,
+    "npth": 8,
+    "castellated": 0,
+    "press_fit": 0
+  },
+  "vias": {
+    "through": 32,
+    "blind": 0,
+    "buried": 0,
+    "micro": 0
+  },
+  "components": {
+    "tht": {
+      "front": 9,
+      "back": 0,
+      "total": 9
+    },
+    "smd": {
+      "front": 33,
+      "back": 0,
+      "total": 33
+    },
+    "unspecified": {
+      "front": 4,
+      "back": 0,
+      "total": 4
+    },
+    "total": {
+      "front": 46,
+      "back": 0,
+      "total": 46
+    }
+  },
+  "drill_holes": [
+    {
+      "count": 48,
+      "shape": "Round",
+      "x_size": "1.0000 mm",
+      "y_size": "1.0000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 32,
+      "shape": "Round",
+      "x_size": "0.3000 mm",
+      "y_size": "0.3000 mm",
+      "plated": true,
+      "source": "Via",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 15,
+      "shape": "Round",
+      "x_size": "0.9500 mm",
+      "y_size": "0.9500 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 4,
+      "shape": "Round",
+      "x_size": "1.2000 mm",
+      "y_size": "1.2000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 2,
+      "shape": "Round",
+      "x_size": "2.2000 mm",
+      "y_size": "2.2000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "N/A",
+      "stop_layer": "N/A"
+    },
+    {
+      "count": 2,
+      "shape": "Round",
+      "x_size": "1.8500 mm",
+      "y_size": "1.8500 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "N/A",
+      "stop_layer": "N/A"
+    }
+  ]
+}
